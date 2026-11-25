@@ -34,5 +34,4 @@ build/
 # local env
 .gitignore
 node_modules
-.vscode/
-.env
+config.bat
